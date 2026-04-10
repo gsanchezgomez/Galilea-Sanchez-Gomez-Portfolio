@@ -1,11 +1,11 @@
 ---
 type: PostLayout
-title: Habits of highly productive web developers ⌨️
-colors: colors-a
-date: '2024-06-10'
+title: UX as Economic Infrastructure - Future Implications 🚀
+colors: colors-b
+date: '2026-03-01'
 author: content/data/team/doris-soto.json
 excerpt: >-
-  More context that may or may not be helpful
+  As digital systems increasingly mediate access to markets, labor, and services, UX design begins to function similarly to traditional infrastructure. This section considers the broader implications of treating design as economic infrastructure and explores how policy, education, and industry investment can shape the future of a creative economy.
 featuredImage:
   type: ImageBlock
   url: /images/featured-Image1.jpg

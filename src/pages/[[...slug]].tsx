@@ -28,7 +28,9 @@ const Page: React.FC<PageComponentProps> = (props) => {
                 <meta name="viewport" content="width=device-width, initial-scale=1" />
                 {site.favicon && <link rel="icon" href={site.favicon} />}
             </Head>
-            <DynamicComponent {...props} />
+            <div className="min-h-screen bg-stone-100">
+                <DynamicComponent {...props} />
+            </div>
         </>
     );
 };

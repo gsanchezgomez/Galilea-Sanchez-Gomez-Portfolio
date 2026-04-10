@@ -1,7 +1,7 @@
 ---
 type: PostLayout
-title: The Great Unbundling
-colors: colors-a
+title: Inequality in the Experience Economy & Labor Participation
+colors: colors-b
 backgroundImage:
   type: BackgroundImage
   url: /images/bg2.jpg
@@ -9,10 +9,10 @@ backgroundImage:
   backgroundPosition: center
   backgroundRepeat: no-repeat
   opacity: 75
-date: '2021-11-03'
+date: '2026-03-05'
 author: content/data/team/doris-soto.json
 excerpt: >-
-  More context that may or may not be helpful
+  Access to intuitive and inclusive design is not evenly distributed across users. This section examines how unequal access to high-quality UX can limit participation in digital markets and reinforce economic inequalities
 featuredImage:
   type: ImageBlock
   url: /images/featured-Image2.jpg
@@ -26,7 +26,7 @@ media:
 bottomSections:
   - elementId: ''
     type: RecentPostsSection
-    colors: colors-f
+    colors: colors-b
     variant: variant-d
     subtitle: Recent posts
     showDate: true
@@ -48,7 +48,7 @@ bottomSections:
   - type: ContactSection
     backgroundSize: full
     title: 'Stay up-to-date with my words ✍️'
-    colors: colors-f
+    colors: colors-b
     form:
       type: FormBlock
       elementId: sign-up-form

@@ -34,28 +34,37 @@ const Component: React.FC<ComponentProps> = (props) => {
 
     return (
         <BaseLayout {...props}>
-            <article className="px-4 py-14 lg:py-20">
-                <header className="max-w-5xl mx-auto mb-10 sm:mb-14">
+            <article className="px-4 py-14 lg:py-15">
+                <header className="max-w-4xl mx-auto mb-10 sm:mb-14">
                     {client && <div className="text-lg uppercase md:mb-6">{client}</div>}
                     <div className="flex flex-col gap-6 md:flex-row md:justify-between">
-                        <time className="text-lg md:order-last" dateTime={dateTimeAttr}>
+                        <time className="text-md md:order-last" dateTime={dateTimeAttr}>
                             {formattedDate}
                         </time>
-                        <h1 className="text-5xl sm:text-6xl md:max-w-2xl md:grow">{title}</h1>
+                        <h1 className="text-4xl sm:text-4xl md:max-w-5xl md:grow">{title}</h1>
                     </div>
                 </header>
                 {description && (
                     <div className="max-w-3xl mx-auto mb-10 text-lg uppercase sm:text-xl sm:mb-14">{description}</div>
                 )}
                 {media && (
-                    <figure className="max-w-5xl mx-auto mb-10 sm:mb-14">
+                    <figure className="max-w-1xl mx-auto mb-10 sm:mb-14">
                         <ProjectMedia media={media} />
                     </figure>
                 )}
                 {markdownContent && (
                     <Markdown
                         options={{ forceBlock: true, overrides: { pre: HighlightedPreBlock } }}
-                        className="max-w-3xl mx-auto prose sm:prose-lg"
+                        className="
+                        max-w-3xl mx-auto
+                        rose sm:prose-lg
+                        prose-gray
+                        text-gray-900
+                        prose-a:text-blue-600
+                        prose-a:font-semibold
+                        prose-a:no-underline
+                        hover:prose-a:underline
+                        "
                     >
                         {markdownContent}
                     </Markdown>
@@ -80,7 +89,14 @@ const Component: React.FC<ComponentProps> = (props) => {
 export default Component;
 
 function ProjectMedia({ media }) {
-    return <DynamicComponent {...media} className={classNames({ 'w-full': media.type === 'ImageBlock' })} />;
+    return (
+        <DynamicComponent
+            {...media}
+            className={classNames('w-full max-h-[480px] object-contain mx-auto', {
+                'w-full': media.type === 'ImageBlock'
+            })}
+        />
+    );
 }
 
 function ProjectNavItem({ project, className }) {

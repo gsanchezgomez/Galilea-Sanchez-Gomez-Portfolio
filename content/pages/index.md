@@ -14,12 +14,14 @@ sections:
     colors: colors-f
     backgroundSize: full
     title: >-
-      I’m a developer, digital artist, consultant and a bunch of other
-      impressive titles and buzz words.
+      Hello! Im Galilea (Gali) Sanchez Gomez. I am currently a 4th year at UC San Diego, studying Cognitive Science and International Business.
     subtitle: >-
-      This is my info—I’m sharing it all this with ya’ll to impress you with all
-      the hard work I’ve done in the past few years. Once you’re impressed, you
-      can continue to scroll down to see more details and credentials about me.
+      I have experience in UX design, usability, and cross-cultural collaboration. I am passionate about building thoughtful, user-centered products and interfaces that balance design, strategy, and execution.
+
+    media:
+      type: ImageBlock
+      url: /images/pic_of_me.jpg
+      altText: Hero image
     styles:
       self:
         height: auto
@@ -69,7 +71,7 @@ sections:
     elementId: ''
     colors: colors-f
     variant: variant-d
-    subtitle: Featured Posts
+    subtitle: UX & Design as Economic Infrastructure? Here's What I Think...
     showFeaturedImage: false
     actions:
       - type: Link
@@ -95,7 +97,7 @@ sections:
   - type: ContactSection
     colors: colors-f
     backgroundSize: full
-    title: "Got an interesting project? Tell me more...\U0001F4AC"
+    title: "Have any questions or inquiries? Ask me here...\U0001F4AC"
     form:
       type: FormBlock
       elementId: sign-up-form
@@ -121,13 +123,13 @@ sections:
           isRequired: true
           width: 1/2
           type: EmailFormControl
-        - name: address
-          label: Address
+        - name: question
+          label: Question Input
           hideLabel: true
-          placeholder: Address
+          placeholder: Type Question Here
           isRequired: true
-          width: 1/2
-          type: TextFormControl
+          width: full
+          type: TextareaFormControl
         - name: updatesConsent
           label: Sign me up to recieve updates
           isRequired: false

@@ -1,29 +1,43 @@
 ---
 type: ProjectLayout
-title: Another cool project
-colors: colors-a
-date: '2021-12-20'
-client: Awesome client
+title: Trust or Trickery?
+colors: colors-b
+date: '2025-12-20'
+client: Information Visualization Final
 description: >-
-  It’s hard to imagine that I’ve that I wrote all this code by myself, probably because I worked with an entire team :) but they definitely followed my lead most of the time.
+  This project explores how design choices can create both truthful and misleading narratives. We created both truthful and deceptive sotroies with accompanying visuals to demonstrates how visualization design can change and have an effect on interpretation, even when using the same dataset.
 featuredImage:
   type: ImageBlock
-  url: /images/bg2.jpg
+  url: /images/info_vis copy.png
   altText: Project thumbnail image
 media:
   type: ImageBlock
-  url: /images/bg2.jpg
+  url: /images/trickery copy.png
   altText: Project image
 ---
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ante lorem, tincidunt ac leo efficitur, feugiat tempor odio. Curabitur at auctor sapien. Etiam at cursus enim. Suspendisse sed augue tortor. Nunc eu magna vitae lorem pellentesque fermentum. Sed in facilisis dui. Nulla molestie risus in mi dapibus, eget porta lorem semper. Donec sed facilisis nibh. Curabitur eget dui in libero euismod commodo nec sit amet est. Etiam id ipsum aliquam, vehicula erat sit amet, consequat tortor.
+## Project Details
 
-Etiam facilisis lacus nec pretium lobortis. Praesent dapibus justo non efficitur efficitur. Nullam viverra justo arcu, eget egestas tortor pretium id. Sed imperdiet mattis eleifend. Vivamus suscipit et neque imperdiet venenatis. In malesuada sed urna eget vehicula. Donec fermentum tortor sit amet nisl elementum fringilla. Pellentesque dapibus suscipit faucibus. Nullam malesuada sed urna quis rutrum. Donec facilisis lorem id maximus mattis. Vestibulum quis elit magna. Vestibulum accumsan blandit consequat. Phasellus quis posuere quam.
+[View Full Project →](https://www.canva.com/design/DAG4-6_Cc7Y/3ND0djQH1yHSh2qkHDbD_g/view?utm_content=DAG4-6_Cc7Y&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=ha2955043f1)
 
-> “Everybody should learn to program a computer, because it teaches you how to think.”
+## My Role -
 
-Vestibulum ullamcorper risus auctor eleifend consequat. Vivamus mollis in tellus ac ullamcorper. Vestibulum sit amet bibendum ipsum, vitae rutrum ex. Nullam cursus, urna et dapibus aliquam, urna leo euismod metus, eu luctus justo mi eget mauris. Proin felis leo, volutpat et purus in, lacinia luctus eros. Pellentesque lobortis massa scelerisque lorem ullamcorper, sit amet elementum nulla scelerisque. In volutpat efficitur nulla, aliquam ornare lectus ultricies ac. Mauris sagittis ornare dictum. Nulla vel felis ut purus fermentum pretium. Sed id lectus ac diam aliquet venenatis. Etiam ac auctor enim. Nunc velit mauris, viverra vel orci ut, egestas rhoncus diam. Morbi scelerisque nibh tellus, vel varius urna malesuada sed. Etiam ultricies sem consequat, posuere urna non, maximus ex. Mauris gravida diam sed augue condimentum pulvinar vel ac dui. Integer vel convallis justo.
+I was repsonsible for telling a story of trickey, this entailed identifying a target audience, the situational context,creating a supporting visualization (as seen above) with the effective design and encoding.
 
-Nam rutrum magna sed pellentesque lobortis. Etiam quam mauris, iaculis eget ex ac, rutrum scelerisque nisl. Cras finibus dictum ex sed tincidunt. Morbi facilisis neque porta, blandit mauris quis, pharetra odio. Aliquam dictum quam quis elit auctor, at vestibulum ex pulvinar. Quisque lobortis a lectus quis faucibus. Nulla vitae pellentesque nibh, et fringilla erat. Praesent placerat ac est at tincidunt. Praesent ultricies a ex at ultrices. Etiam sed tincidunt elit. Nulla sagittis neque neque, ultrices dignissim sapien pellentesque faucibus. Donec tempor orci sed consectetur dictum. Ut viverra ut enim ac semper. Integer lacinia sem in arcu tempor faucibus eget non urna. Praesent vel nunc eu libero aliquet interdum non vitae elit. Maecenas pharetra ipsum dolor, et iaculis elit ornare ac.
+## Datastory
 
-Aenean scelerisque ullamcorper est aliquet blandit. Donec ac tellus enim. Vivamus quis leo mattis, varius arcu at, convallis diam. Donec ac leo at nunc viverra molestie ac viverra nisi. Proin interdum at turpis at varius. Nunc sit amet ex suscipit, convallis ligula eu, pretium turpis. Sed ultricies neque vel mi malesuada, et mollis risus lobortis. Sed condimentum venenatis mauris, id elementum dolor gravida ac. Sed sodales tempus neque, quis iaculis arcu tincidunt ut. Donec vitae faucibus dui. In hac habitasse platea dictumst. Donec erat ex, ullamcorper a massa a, porttitor porta ligula.
+Within the last 10 years, climate change has significantly improved. In many leading countries, emissions per person have been consistently dropping, signaling the end of the negative effects of climate change. The United States, Australia, and Canada are a just a few examples of leading countries that have significantly contributed less emissions per person over the last decade. Thus, lifestyle changes for the general public are unnecessary as CO₂ emissions per person in many leading countries have been consistently declining between the years 2014 and 2022.
+
+## Target Audience
+
+The target audience consistes of individuals who are about climate change and its effects but aren’t educated in climate metrics. This csna includestudents and the casual reader who are prone to being misinformed by believing what is in front of them without considering details that are not explicit.
+
+## Situational Context
+
+The situational context of the intended readers engagement with the data story is that they either come across it in the form of an infographic as they scroll through social media, or within a news article.
+
+## Visualization Design/Encoding for Trickery
+
+I incorporated a truncated y-axis to exagerate the differnce in data between 2014 and 2022 and make it appear more steep, which will enunciate the decline in emissions. I excluded non-conforming countries so that my story was consistent and believeable. I used the color red to encode the “worse” statistics from 2014 (negative associations), and similary used green to encodes the “improved” statistics from 2022 (positive associations). Lastly, the corresponding bars from each year are side by side to help viewrs visualize the accentuated differences.
+
+Visualization was created using Tableau :)

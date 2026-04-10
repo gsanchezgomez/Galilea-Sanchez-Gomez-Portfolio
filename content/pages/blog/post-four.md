@@ -1,11 +1,11 @@
 ---
 type: PostLayout
-title: Sharing my wisdom with the world 🌎
-colors: colors-a
-date: '2024-02-01'
+title: From Products to Experiences in Global Markets 🌎
+colors: colors-b
+date: '2026-03-02'
 author: content/data/team/doris-soto.json
 excerpt: >-
-  More context that may or may not be helpful
+  Global markets are increasingly shifting away from the production of tangible goods toward the creation of intangible experiences. This section explores how this transformation changes the sources of economic value and highlights the growing importance of design and user experience in shaping how consumers interact with products, services, and digital platforms.
 featuredImage:
   type: ImageBlock
   url: /images/featured-Image4.jpg

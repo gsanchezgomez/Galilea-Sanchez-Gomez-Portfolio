@@ -1,11 +1,11 @@
 ---
 type: PostLayout
-title: AI are so hot right now
-colors: colors-a
-date: '2024-05-02'
+title: Friction, Thresholds, and User Behavior
+colors: colors-b
+date: '2026-03-01'
 author: content/data/team/doris-soto.json
 excerpt: >-
-  More context that may or may not be helpful
+  Digital interfaces shape how users move through economic systems. Understanding how friction and thresholds operate helps explain why UX design has real economic consequences.
 featuredImage:
   type: ImageBlock
   url: /images/featured-Image5.jpg

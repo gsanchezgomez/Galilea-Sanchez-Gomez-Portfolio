@@ -59,7 +59,7 @@ export default function Component(props: HeroSection) {
                 </div>
                 {media && (
                     <div
-                        className={classNames('flex flex-1 w-full', {
+                        className={classNames('max-w-sm mx-auto rounded-xl shadow-md', {
                             'justify-center': sectionAlign === 'center',
                             'justify-end': sectionAlign === 'right'
                         })}

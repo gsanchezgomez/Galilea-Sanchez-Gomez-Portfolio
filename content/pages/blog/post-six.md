@@ -1,11 +1,11 @@
 ---
 type: PostLayout
-title: How to Structure and Organize a Next.js Project 🗂️
-colors: colors-a
-date: '2024-06-03'
+title: UX Design and the Rise of the Creative Economy 🗂️
+colors: colors-b
+date: '2026-03-01'
 author: content/data/team/doris-soto.json
 excerpt: >-
-  More context that may or may not be helpful
+  As economies shift toward experience-based consumption, design increasingly influences how value is created and distributed. This section introduces the concept of the creative economy and explains how design-based labor generates economic value across industries.
 featuredImage:
   type: ImageBlock
   url: /images/featured-Image6.jpg

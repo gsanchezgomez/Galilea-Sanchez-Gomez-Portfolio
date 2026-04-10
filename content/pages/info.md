@@ -14,14 +14,11 @@ sections:
     colors: colors-f
     backgroundSize: full
     text: >+
-      # Hey I’m a developer. I’ve been born and raised in the world, and that’s
-      also where I’m based. I’m currently a free agent, ex-this, ex-that,
-      ex-super big name. When I’m not coding, writing or creating, I eat
-      cereals. I have a dog, check her out [@mygod](https://www.stackbit.com/).
+      # I am a cat mom who loves being outdoors, the gym, trying new foods, and partaking in some retail therapy. I’m also an aspiring travel enthusiast with a curiosity for new cultures and experiences. 
 
     media:
       type: ImageBlock
-      url: /images/about.jpg
+      url: /images/me_tigger_lucas.png
       altText: Hero image
     styles:
       self:
@@ -108,15 +105,15 @@ sections:
         actions:
           - type: Link
             label: GitHub
-            url: 'https://github.com/'
+            url: 'https://github.com/gsanchezgomez'
         styles:
           self:
             textAlign: left
       - type: FeaturedItem
         actions:
           - type: Link
-            label: Twitter
-            url: 'https://twitter.com/'
+            label: Handshake
+            url: 'https://ucsd.joinhandshake.com/profiles/8bajcv'
         styles:
           self:
             textAlign: left
@@ -124,15 +121,15 @@ sections:
         actions:
           - type: Link
             label: LinkedIn
-            url: 'https://www.linkedin.com/'
+            url: 'https://www.linkedin.com/in/galilea-sanchez-gomez-8aa447303'
         styles:
           self:
             textAlign: left
       - type: FeaturedItem
         actions:
           - type: Link
-            label: CodePen
-            url: 'https://codepen.io/'
+            label: Figma
+            url: 'https://www.figma.com/@galileasanchezg'
         styles:
           self:
             textAlign: left
@@ -140,7 +137,7 @@ sections:
         actions:
           - type: Link
             label: Discord
-            url: 'https://discord.com/'
+            url: 'https://discord.com/channels/@gali2232'
         styles:
           self:
             textAlign: left
@@ -177,24 +174,26 @@ sections:
         borderStyle: solid
   - type: LabelsSection
     colors: colors-f
-    subtitle: 'Skills:'
+    subtitle: 'Skills/Relevant Coursework:'
     items:
       - type: Label
-        label: 'WEB 1, 2, 3'
+        label: 'Python, HTML, CSS, JavaScript'
       - type: Label
-        label: React
+        label: Usability/Information Architecture
       - type: Label
-        label: Microsoft Office
+        label: Tableau (Data Visualization)
       - type: Label
-        label: Next.js
+        label: Data Science Processes
       - type: Label
-        label: Netlify
+        label: Figma (Prototyping)
       - type: Label
-        label: Pancakes
+        label: Sketch
       - type: Label
-        label: C++
+        label: Supply Chain/Project Management
       - type: Label
-        label: Swift
+        label: Managing/Leading Diverse Teams
+      - type: Label
+        label: Product Marketing/Management
   - type: DividerSection
     styles:
       self:
@@ -208,10 +207,13 @@ sections:
         borderStyle: solid
   - type: TextSection
     variant: variant-a
-    subtitle: 'Contact:'
+    subtitle: 'Contact Me Here!'
     colors: colors-f
     text: |
-      [thisismyemail.@myemail.me](mailto:thisismyemail.@myemail.me)
+      Email: 2132gali@gmail.com or gsanchezgomez@ucsd.edu
+
+      Phone: (805)825-7062
+
   - type: DividerSection
     styles:
       self:
@@ -229,42 +231,39 @@ sections:
       - type: FeaturedItem
         subtitle: 'Experience:'
         text: |-
-          **Current**
+          **September 2025 - Present**
 
-          * freelance @freelance.me
+          * Hospitality & Conference Services, UC San Diego - La Jolla, CA
 
-          **2018-2021**
+            (Hospitality Student Associate) 
 
-          * fullstack at this startup
+          **June 2025 - September 2025**
 
-          **2015**
+          * R. Burke Corporation - San Luis Obispo, CA
 
-          * senior front-end at this place
+            (Project Management Intern) 
 
-          **2013**
+          **September 2023 - Present**
 
-          * intern developer at a big company
+          * Dirty Birds La Jolla - La Jolla, CA
 
-          **2011**
+            (Cashier)
 
-          * flipping burgers
         styles:
           self:
             textAlign: left
       - type: FeaturedItem
         subtitle: 'Education:'
         text: |-
-          **2015-2018**
+          **Fall 2022 - Spring 2026**
 
-          * ba computer sciense at a semi fancy school
+          * B.S. Cognitive Science - Specialization in Design & Interaction
+          * B.A. International Studies - International Business
 
-          **2014**
 
-          * react certificate somewhere
+          **2018 - 2022**
 
-          **2011**
-
-          * my highschool
+          * Pioneer Valley High School - Santa Maria, CA
         styles:
           self:
             textAlign: left

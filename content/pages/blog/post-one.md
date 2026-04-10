@@ -1,11 +1,11 @@
 ---
 type: PostLayout
-title: How I started a startup 🚀
-colors: colors-a
-date: '2021-06-28'
+title: UX Failure - Economic Costs of Poor Design
+colors: colors-b
+date: '2026-03-01'
 author: content/data/team/doris-soto.json
 excerpt: >-
-  More context that may or may not be helpful
+  Poorly designed interfaces do more than frustrate users—they create measurable economic costs. This section examines real-world examples that illustrate how weak usability decisions introduce friction, reduce productivity, and damage trust.
 featuredImage:
   type: ImageBlock
   url: /images/featured-Image1.jpg

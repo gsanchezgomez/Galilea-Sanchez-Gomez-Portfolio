@@ -1,11 +1,11 @@
 ---
 type: PostLayout
-title: Composable - the future of web
+title: Experiences as Products - How UX Creates Value ⌨️
 colors: colors-b
-date: '2024-01-01'
+date: '2026-03-05'
 author: content/data/team/doris-soto.json
 excerpt: >-
-  More context that may or may not be helpful
+  As experiences become central to economic exchange, value is no longer derived solely from functionality but from how users engage with products and services. This section examines how user experience design creates value by shaping perception, building trust, and increasing users’ willingness to engage and pay.
 featuredImage:
   type: ImageBlock
   url: /images/featured-Image3.jpg

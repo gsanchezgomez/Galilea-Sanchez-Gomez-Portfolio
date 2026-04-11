@@ -16,11 +16,11 @@ sections:
     title: >-
       Hello! Im Galilea (Gali) Sanchez Gomez. I am currently a 4th year at UC San Diego, studying Cognitive Science and International Business.
     subtitle: >-
-      I have experience in UX design, usability, and cross-cultural collaboration. I am passionate about building thoughtful, user-centered products and interfaces that balance design, strategy, and execution.
+      I'm passionate about UX design, usability, and accesibility. My goal is to be a contributor to building inclusive, user-centered products and interfaces that balance design, strategy, and empathy.
 
     media:
       type: ImageBlock
-      url: /images/pic_of_me.jpg
+      url: /images/pic_of_me.JPG
       altText: Hero image
     styles:
       self:
@@ -97,7 +97,7 @@ sections:
   - type: ContactSection
     colors: colors-f
     backgroundSize: full
-    title: "Have any questions or inquiries? Ask me here...\U0001F4AC"
+    title: "Have any questions or curiosities? Ask me here...\U0001F4AC"
     form:
       type: FormBlock
       elementId: sign-up-form
